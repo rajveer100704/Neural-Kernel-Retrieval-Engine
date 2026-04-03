@@ -1,0 +1,6 @@
+torch
+faiss-cpu
+faiss-gpu
+fastapi
+uvicorn
+numpy

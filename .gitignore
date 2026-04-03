@@ -1,0 +1,58 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv
+venv/
+ENV/
+
+# --- CUDA / C++ ---
+*.o
+*.obj
+*.exe
+*.dll
+*.lib
+*.a
+*.pyd
+cuda/build/
+cuda/dist/
+cuda/*.so
+
+# --- FAISS & Data ---
+data/*.faiss
+data/*.json
+results/*.json
+results/*.png
+
+# --- System & IDE ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Gemini/AI Artifacts ---
+.gemini/
+.agents/
+.brain/
+implementation_plan.md
+task.md
+walkthrough.md
